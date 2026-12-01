@@ -16,7 +16,10 @@ load_dotenv()
 
 # ── Shared resources (created once, imported everywhere) ───────────
 llm = ChatGroq(model="openai/gpt-oss-120b")
-github = GitHubAPIWrapper()
+try:
+    github = GitHubAPIWrapper()
+except Exception as e:
+    print(e)
 toolkit = GitHubToolkit.from_github_api_wrapper(github, include_release_tools=True)
 
 # Rename tools so they have clean, snake_case names

@@ -8,7 +8,7 @@ Run standalone:  python -m src.agents.changelog_generator
 
 from langchain.agents import create_agent
 
-from .utils import llm, get_changelog_tools
+from utils import llm, get_changelog_tools
 
 changelog_generator = create_agent(
     model=llm,

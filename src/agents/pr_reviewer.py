@@ -9,7 +9,7 @@ Run standalone:  python -m src.agents.pr_reviewer
 
 from langchain.agents import create_agent
 
-from .utils import llm, get_pr_reviewer_tools
+from utils import llm, get_pr_reviewer_tools
 
 pr_reviewer = create_agent(
     model=llm,

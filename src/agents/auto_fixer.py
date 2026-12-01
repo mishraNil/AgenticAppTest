@@ -9,7 +9,7 @@ Run standalone:  python -m src.agents.auto_fixer
 
 from langchain.agents import create_agent
 
-from .utils import llm, get_auto_fixer_tools
+from utils import llm, get_auto_fixer_tools
 
 auto_fixer = create_agent(
     model=llm,

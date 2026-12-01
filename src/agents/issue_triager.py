@@ -9,7 +9,7 @@ Run standalone:  python -m src.agents.issue_triager
 
 from langchain.agents import create_agent
 
-from .utils import llm, get_issue_triager_tools
+from utils import llm, get_issue_triager_tools
 
 issue_triager = create_agent(
     model=llm,

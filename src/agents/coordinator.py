@@ -14,11 +14,11 @@ from langchain.tools import tool, InjectedToolCallId
 from langchain_core.messages import ToolMessage
 from langgraph.types import Command
 
-from .utils import llm
-from .pr_reviewer import pr_reviewer
-from .issue_triager import issue_triager
-from .changelog_generator import changelog_generator
-from .auto_fixer import auto_fixer
+from utils import llm
+from pr_reviewer import pr_reviewer
+from issue_triager import issue_triager
+from changelog_generator import changelog_generator
+from auto_fixer import auto_fixer
 
 
 # ── Wrap each subagent as a tool the coordinator can call ──────────
